@@ -1,5 +1,7 @@
 # Missed-Call Revenue Calculator
 
+[![Calculator tests](https://github.com/nivey1997-hash/missed-call-revenue-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/nivey1997-hash/missed-call-revenue-calculator/actions/workflows/ci.yml)
+
 Estimate how much revenue a service business might recover by following up on missed calls. [Try the live calculator](https://nivey1997-hash.github.io/missed-call-revenue-calculator/).
 
 ## Run locally
